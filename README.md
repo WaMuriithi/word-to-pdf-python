@@ -1,7 +1,7 @@
 # 🐍 Word to PDF Converter (MS Word, Python, Windows)
 
 A simple and reliable python script to convert Word documents (.docx, .doc) to PDF.
-The script was built as a give back to the community after obtaining a [PowerShell script from the Internet](https://superuser.com/questions/17612/batch-convert-word-documents-to-pdfs) that helped me to convert 50+ regulatory documents (GDP procedures and forms) to meet a tight deadline. PowerShell script provided in files.
+The script was built as a give back to the community after obtaining a [PowerShell script from the Internet](https://superuser.com/questions/17612/batch-convert-word-documents-to-pdfs) that helped me convert 50+ regulatory documents (GDP procedures and forms), enabling me meet a tight deadline. PowerShell script provided in files.
 
 ## 🚩 Why this Script
 + Use Microsoft Word via COM, ensuring accuracy through the native MS Word to PDF converter
